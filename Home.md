@@ -14,5 +14,5 @@ Planned:
 For more information see:
 
 * [How to build from source](https://github.com/libyal/libhibr/wiki/Building)
-* [Downloads](https://github.com/libyal/libhibr/releases/)
+* [Downloads](https://github.com/libyal/libhibr/releases)
 
